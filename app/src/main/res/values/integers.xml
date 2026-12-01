@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Celular en vertical: 3 personajes por fila -->
+    <integer name="columnas_catalogo">3</integer>
+</resources>

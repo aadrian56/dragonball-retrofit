@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo original de la app: esfera de energia con una estrella -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Aura exterior -->
+    <path
+        android:fillColor="@color/blanco_translucido"
+        android:pathData="M100,4 A96,96 0 1,1 99.9,4 Z" />
+
+    <!-- Esfera principal -->
+    <path
+        android:fillColor="@color/db_naranja"
+        android:strokeColor="@color/db_naranja_oscuro"
+        android:strokeWidth="4"
+        android:pathData="M100,16 A84,84 0 1,1 99.9,16 Z" />
+
+    <!-- Brillo de la esfera -->
+    <path
+        android:fillColor="@color/blanco_translucido"
+        android:pathData="M58,62 A22,14 -35 1,1 57.9,62 Z" />
+
+    <!-- Estrella central -->
+    <path
+        android:fillColor="@color/db_amarillo"
+        android:strokeColor="@color/db_naranja_oscuro"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M100.0,64.0 L110.0,90.2 L138.0,91.6 L116.2,109.3 L123.5,136.4 L100.0,121.0 L76.5,136.4 L83.8,109.3 L62.0,91.6 L90.0,90.2 Z" />
+</vector>

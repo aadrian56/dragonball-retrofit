@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Solo se sobrescriben los colores semanticos para el modo oscuro -->
+    <color name="fondo">#FF121212</color>
+    <color name="superficie">#FF1E1E1E</color>
+    <color name="texto_principal">#FFF5F5F5</color>
+    <color name="texto_secundario">#FFB0B0B0</color>
+    <color name="borde_tarjeta">#FF4A3418</color>
+    <color name="fondo_imagen">#FF2A2118</color>
+    <color name="error">#FFEF9A9A</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet (ancho minimo 600dp): 6 personajes por fila -->
+    <integer name="columnas_catalogo">6</integer>
+</resources>

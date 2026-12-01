@@ -1,3 +1,56 @@
 <resources>
-    <string name="app_name">ProjectRetrofit</string>
+    <!-- General -->
+    <string name="app_name">Dragon Ball App</string>
+
+    <!-- Titulos de las actividades (AndroidManifest) -->
+    <string name="label_personajes">Personajes</string>
+    <string name="label_detalle">Detalle del personaje</string>
+
+    <!-- Pantalla de bienvenida -->
+    <string name="inicio_titulo">Dragon Ball</string>
+    <string name="inicio_subtitulo">Catálogo de guerreros</string>
+    <string name="inicio_descripcion">Explora los personajes del universo Dragon Ball y descubre su raza, su ki y su historia.</string>
+    <string name="btn_ver_personajes">Ver personajes</string>
+    <string name="inicio_creditos">Datos obtenidos de dragonball-api.com</string>
+
+    <!-- Pantalla de personajes (catalogo) -->
+    <string name="personajes_titulo">Personajes</string>
+    <string name="personajes_subtitulo">Toca un guerrero para ver su detalle</string>
+    <string name="buscador_hint">Buscar personaje por nombre</string>
+    <string name="sin_resultados">No se encontraron personajes con ese nombre.</string>
+    <string name="item_ki">Ki: %1$s</string>
+    <string name="foto_personaje_desc">Imagen de %1$s</string>
+
+    <!-- Estados de carga y error -->
+    <string name="cargando">Cargando…</string>
+    <string name="error_sin_conexion">No hay conexión a internet. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="error_carga">No se pudo cargar la información. Inténtalo de nuevo.</string>
+    <string name="error_id_invalido">No se recibió el personaje seleccionado.</string>
+    <string name="btn_reintentar">Reintentar</string>
+
+    <!-- Pantalla de detalle -->
+    <string name="btn_regresar">Regresar</string>
+    <string name="etiqueta_ki">Ki</string>
+    <string name="etiqueta_max_ki">Ki máximo</string>
+    <string name="etiqueta_genero">Género</string>
+    <string name="etiqueta_descripcion">Descripción</string>
+    <string name="dato_no_disponible">No disponible</string>
+
+    <!-- Traduccion de las razas que devuelve la API (en ingles) -->
+    <string name="raza_saiyan">Saiyajin</string>
+    <string name="raza_namekian">Namekiano</string>
+    <string name="raza_human">Humano</string>
+    <string name="raza_majin">Majin</string>
+    <string name="raza_frieza">Raza de Freezer</string>
+    <string name="raza_android">Androide</string>
+    <string name="raza_jiren">Raza de Jiren</string>
+    <string name="raza_god">Dios</string>
+    <string name="raza_angel">Ángel</string>
+    <string name="raza_evil">Maligno</string>
+    <string name="raza_desconocida">Desconocida</string>
+
+    <!-- Traduccion de los generos que devuelve la API (en ingles) -->
+    <string name="genero_masculino">Masculino</string>
+    <string name="genero_femenino">Femenino</string>
+    <string name="genero_desconocido">Desconocido</string>
 </resources>
