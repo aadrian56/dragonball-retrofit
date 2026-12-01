@@ -2,7 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Permiso para consumir la API de Dragon Ball -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Permiso para comprobar si hay conexion antes de llamar a la API -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 
     <application
         android:allowBackup="true"
@@ -12,11 +15,12 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ProjectRetrofit" >
+        android:theme="@style/Theme.ProjectRetrofit">
 
         <activity
-            android:name="com.example.projectretrofit.main.Pantalla"
-            android:exported="true">
+            android:name="com.example.projectretrofit.main.Inicio"
+            android:exported="true"
+            android:label="@string/app_name">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -26,8 +30,15 @@
         </activity>
 
         <activity
+            android:name="com.example.projectretrofit.main.Pantalla"
+            android:exported="false"
+            android:label="@string/label_personajes" />
+
+        <activity
             android:name="com.example.projectretrofit.main.DetallePersonaje"
-            android:exported="false" />
+            android:exported="false"
+            android:label="@string/label_detalle"
+            android:parentActivityName="com.example.projectretrofit.main.Pantalla" />
 
     </application>
 
