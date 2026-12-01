@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Medidas en horizontal: la altura disponible es menor, se compactan cabeceras e imagenes -->
+
+    <!-- Bienvenida -->
+    <dimen name="inicio_logo_ancho_max">240dp</dimen>
+    <dimen name="inicio_descripcion_margen_superior">8dp</dimen>
+    <dimen name="inicio_boton_margen_superior">16dp</dimen>
+
+    <!-- Cabecera del catalogo -->
+    <dimen name="cabecera_padding_superior">4dp</dimen>
+    <dimen name="cabecera_padding_inferior">12dp</dimen>
+    <dimen name="personajes_titulo_tamano">22sp</dimen>
+    <dimen name="buscador_margen_superior">8dp</dimen>
+
+    <!-- Detalle -->
+    <dimen name="detalle_imagen_alto">150dp</dimen>
+    <dimen name="detalle_imagen_margen_superior">8dp</dimen>
+</resources>

@@ -38,6 +38,9 @@ class Pantalla : AppCompatActivity() {
         binding = PantallawebBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        // En horizontal se oculta el subtitulo (res/values-land/bools.xml)
+        binding.personajesSubtitulo.isVisible = resources.getBoolean(R.bool.mostrar_subtitulo_catalogo)
+
         configurarLista()
         configurarBuscador()
         binding.btnReintentar.setOnClickListener { cargarPersonajes() }

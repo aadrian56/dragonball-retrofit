@@ -21,7 +21,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.4"
         app:layout_constraintVertical_chainStyle="packed"
-        app:layout_constraintWidth_max="340dp" />
+        app:layout_constraintWidth_max="@dimen/inicio_logo_ancho_max" />
 
     <TextView
         android:id="@+id/inicio_subtitulo"
@@ -44,7 +44,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="32dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="@dimen/inicio_descripcion_margen_superior"
         android:gravity="center"
         android:lineSpacingExtra="4dp"
         android:text="@string/inicio_descripcion"
@@ -60,7 +60,7 @@
         android:id="@+id/btn_ver_personajes"
         android:layout_width="wrap_content"
         android:layout_height="60dp"
-        android:layout_marginTop="40dp"
+        android:layout_marginTop="@dimen/inicio_boton_margen_superior"
         android:paddingStart="32dp"
         android:paddingEnd="32dp"
         android:text="@string/btn_ver_personajes"
@@ -75,7 +75,7 @@
         app:iconGravity="textEnd"
         app:iconPadding="12dp"
         app:iconTint="@color/blanco"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/inicio_creditos"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/inicio_descripcion" />

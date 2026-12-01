@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Medidas en vertical. En horizontal se sobrescriben en values-land/dimens.xml -->
+
+    <!-- Bienvenida -->
+    <dimen name="inicio_logo_ancho_max">340dp</dimen>
+    <dimen name="inicio_descripcion_margen_superior">16dp</dimen>
+    <dimen name="inicio_boton_margen_superior">40dp</dimen>
+
+    <!-- Cabecera del catalogo -->
+    <dimen name="cabecera_padding_superior">12dp</dimen>
+    <dimen name="cabecera_padding_inferior">20dp</dimen>
+    <dimen name="personajes_titulo_tamano">28sp</dimen>
+    <dimen name="buscador_margen_superior">16dp</dimen>
+
+    <!-- Detalle -->
+    <dimen name="detalle_imagen_alto">260dp</dimen>
+    <dimen name="detalle_imagen_margen_superior">40dp</dimen>
+</resources>
