@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Configuracion personal de Android Studio
+/.idea/.name
+/.idea/vcs.xml
